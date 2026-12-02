@@ -1,6 +1,6 @@
 # AI Usage Disclosure (Level 1)
 
-**Course:** Software Testing and Debugging (KBTU 2026)
+**Course:** Software Testing
 **Assignment:** SIS 4 - Simple Performance Test
 **Policy:** Level 1 (AI allowed with disclosure)
 
